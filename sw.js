@@ -1,6 +1,6 @@
 
-const key='caltrack-'+"a3c2dd389b0a0006";
-const files=["./apple.png","./foods.json","./icon.png","./index.html","./inter-license.txt","./inter.woff2","./manifest.webmanifest","./manrope-license.txt","./manrope.woff2","./mark.svg","./meal0.webp","./meal1.webp","./meal2.webp","./meal3.webp","./small.png","./assets/index-DCY3ki5R.js","./assets/index-SCDbO4aR.css","./assets/ocr-DccLiDK3.js","./ocr/LICENSE.txt","./ocr/core.js","./ocr/eng.traineddata.gz","./ocr/worker.min.js","./ocr/worker.min.js.LICENSE.txt","./"]
+const key='caltrack-'+"c8640acf64bb1f9d";
+const files=["./apple.png","./foods.json","./icon.png","./index.html","./inter-license.txt","./inter.woff2","./manifest.webmanifest","./manrope-license.txt","./manrope.woff2","./mark.svg","./meal0.webp","./meal1.webp","./meal2.webp","./meal3.webp","./small.png","./assets/index-BUOg13Gt.css","./assets/index-COc3icCh.js","./assets/ocr-4n1Th2dR.js","./ocr/LICENSE.txt","./ocr/core.js","./ocr/eng.traineddata.gz","./ocr/worker.min.js","./ocr/worker.min.js.LICENSE.txt","./"]
 self.addEventListener('install',e=>e.waitUntil(caches.open(key).then(cache=>cache.addAll(files.map(url=>new Request(new URL(url,self.registration.scope),{cache:"reload"})))).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('caltrack-')&&k!==key).map(k=>caches.delete(k)))).then(()=>clients.claim())))
 self.addEventListener('fetch',e=>{
