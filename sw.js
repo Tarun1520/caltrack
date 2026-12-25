@@ -1,6 +1,6 @@
 
-const key='caltrack-'+"cb7cfd8a46e9b934";
-const files=["./apple.png","./foods.json","./icon.png","./index.html","./inter-license.txt","./inter.woff2","./manifest.webmanifest","./manrope-license.txt","./manrope.woff2","./mark.svg","./meal0.webp","./meal1.webp","./meal2.webp","./meal3.webp","./small.png","./assets/index-Bpt-UO7q.css","./assets/index-CUtl4lNI.js","./"]
+const key='caltrack-'+"84b47e7be1ab52a6";
+const files=["./apple.png","./foods.json","./icon.png","./index.html","./inter-license.txt","./inter.woff2","./manifest.webmanifest","./manrope-license.txt","./manrope.woff2","./mark.svg","./meal0.webp","./meal1.webp","./meal2.webp","./meal3.webp","./small.png","./assets/index-Bpt-UO7q.css","./assets/index-rQ7eo2oK.js","./"]
 self.addEventListener('install',e=>e.waitUntil(caches.open(key).then(cache=>cache.addAll(files))))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('caltrack-')&&k!==key).map(k=>caches.delete(k)))).then(()=>clients.claim())))
 self.addEventListener('fetch',e=>{
